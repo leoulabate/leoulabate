@@ -1,21 +1,19 @@
 # Leo Abate
 
-Client Experience professional in Toronto with a product mindset. I help people through complex problems for a living, and I build digital products that solve everyday problems.
-
-## What I do
-- Client support for 401(k) retirement plans at Goldman Sachs: enrollments, contributions, transfers, rollovers, withdrawals and loans, explained in plain language
-- Escalations and retention experience from Rogers: listening first, then solving
-- A product lens on service: I look for the pattern behind repeat problems and design it out
-
-## What I am building
-- **Settle Buddy** — a settlement companion for newcomers to Canada: a First 90 Days guide and workshops that turn a confusing first three months into a clear checklist
-- **Resident Kit** — an equipment library for apartment and condo buildings: residents rent everyday items from a locker inside their own building, the building provides only the space
-- **Buna Connect** — authentic Ethiopian coffee ceremonies for offices, campuses and events across Toronto and the GTA, hosted by our team
+Client Experience professional in Toronto with a background in business management and a product lens on service. My work and research sit in the same place: how people navigate complex systems, and how better design makes those systems easier.
 
 ## Background
-Business Management graduate of Addis Ababa University. I came to Canada in 2022 and built my career here in client-facing roles, from frontline sales to financial services. That path is why my products focus on people navigating unfamiliar systems.
+- Business Management graduate, Addis Ababa University
+- Client support for 401(k) retirement plans at Goldman Sachs: enrollments, contributions, transfers, rollovers, withdrawals and loans, explained in plain language
+- Escalations and retention at Rogers, where I learned to listen first and solve second
+- Based in Toronto since 2022
+
+## Research and projects
+- **Newcomer Settlement Research** — journey mapping the first 90 days in Canada: which tasks unlock which, where information breaks down, and how sequencing changes outcomes for new arrivals
+- **Shared Resource Systems** — a design study of access over ownership in high-density housing: how a shared equipment library inside a residential building could work, and what residents actually need
+- **Escalation Experience Research** — patterns from frontline escalations: why customers escalate, what being heard changes, and how resolution order affects trust
+- **Retirement Literacy Research** — how plan members misunderstand common 401(k) concepts, and how plain-language explanation closes the gap
 
 ## Links
 - Portfolio: https://leo-abate.netlify.app
 - LinkedIn: https://www.linkedin.com/in/leoul-abate
-- Buna Connect: https://bunaconnect.com
