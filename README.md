@@ -1,19 +1,40 @@
 # Leo Abate
 
-Client Experience professional in Toronto with a background in business management and a product lens on service. My work and research sit in the same place: how people navigate complex systems, and how better design makes those systems easier.
+**Client Experience professional · Toronto, Canada**
 
-## Background
+I work where people meet complicated systems. Retirement plans, telecom accounts, settlement paperwork: the systems differ, the human problem is the same. People get stuck, lose trust, and give up on processes that were supposed to help them. My work, on the job and in my research, is about finding where that happens and designing it out.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-leo--abate.netlify.app-0A66C2?style=flat)](https://leo-abate.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leoul%20Abate-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/leoul-abate)
+
+## The short version
+
 - Business Management graduate, Addis Ababa University
-- Client support for 401(k) retirement plans at Goldman Sachs: enrollments, contributions, transfers, rollovers, withdrawals and loans, explained in plain language
-- Escalations and retention at Rogers, where I learned to listen first and solve second
-- Based in Toronto since 2022
+- Daily work: supporting members of 401(k) retirement plans at Goldman Sachs, translating plan mechanics into decisions people can act on
+- Before that: escalations and retention at Rogers, the desk where cases land after the first fix has already failed
+- In Toronto since 2022, which is where the settlement research below comes from
 
-## Research and projects
-- **Newcomer Settlement Research** — journey mapping the first 90 days in Canada: which tasks unlock which, where information breaks down, and how sequencing changes outcomes for new arrivals
-- **Shared Resource Systems** — a design study of access over ownership in high-density housing: how a shared equipment library inside a residential building could work, and what residents actually need
-- **Escalation Experience Research** — patterns from frontline escalations: why customers escalate, what being heard changes, and how resolution order affects trust
-- **Retirement Literacy Research** — how plan members misunderstand common 401(k) concepts, and how plain-language explanation closes the gap
+## Research
 
-## Links
-- Portfolio: https://leo-abate.netlify.app
-- LinkedIn: https://www.linkedin.com/in/leoul-abate
+Four projects, one thread: how ordinary people get through systems that were not designed with them in mind.
+
+| Project | Question it asks |
+| --- | --- |
+| [Newcomer Settlement Research](https://github.com/leoulabate/newcomer-settlement-research) | Why do new arrivals stall in their first 90 days, and how much of it is sequencing rather than information? |
+| [Shared Resource Systems](https://github.com/leoulabate/shared-resource-systems) | What would make residents actually share equipment instead of buying, borrowing and going without? |
+| [Escalation Experience Research](https://github.com/leoulabate/escalation-experience-research) | What turns a complaint into an escalation, and what turns it back? |
+| [Retirement Literacy Research](https://github.com/leoulabate/retirement-literacy-research) | Where does the standard explanation of a 401(k) lose the member, and what works instead? |
+
+## How I think about service
+
+**Listen before solving.** A customer who has explained a problem twice does not need a faster answer. They need evidence they were heard. Resolution offered before acknowledgment rarely lands, however correct it is.
+
+**Order is a design choice.** In settlement, in support, in onboarding: the same steps in the wrong order produce failure that looks like user error and is not.
+
+**Plain language is not dumbing down.** If a member cannot repeat the explanation back in their own words, the explanation failed, not the member.
+
+## Currently
+
+Building out the four research threads above and open to conversations about client experience, service design and product roles.
+
+**Reach me:** through [LinkedIn](https://www.linkedin.com/in/leoul-abate) or the [portfolio site](https://leo-abate.netlify.app).
